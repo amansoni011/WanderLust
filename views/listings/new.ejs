@@ -1,0 +1,70 @@
+<% layout("/layouts/boilerplate") %>
+<div class="row mb-5">
+  <div class="col-8 offset-2">
+    <h2>Create new Listing</h2>
+    <form
+      method="POST"
+      action="/listings"
+      class="new-form needs-validation"
+      novalidate
+    >
+      <div class="mb-3 fi">
+        <label for="title" class="form-label">Title</label>
+        <input
+          type="text"
+          id="title"
+          class="form-control"
+          name="listing[title]"
+          required
+        />
+        <div class="valid-feedback">Title looks Good!</div>
+        <div class="invalid-feedback">Title is required!</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <input
+          type="text"
+          class="form-control"
+          name="listing[description]"
+          required
+        />
+        <div class="invalid-feedback">Description is required!</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="image" class="form-label">Enter Image URL</label>
+        <input
+          type="text"
+          class="form-control"
+          id="image"
+          name="listing[image]"
+        />
+      </div>
+      <div class="row">
+        <div class="mb-3 col-md-4">
+          <label class="form-label">Enter price</label>
+          <input
+            type="text"
+            class="form-control"
+            name="listing[price]"
+            required
+          />
+          <div class="invalid-feedback">Price is required!</div>
+        </div>
+
+        <div class="mb-3 col-md-8">
+          <label class="form-label">Enter location</label>
+          <input type="text" class="form-control" name="listing[location]" />
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Enter country</label>
+        <input type="text" class="form-control" name="listing[country]" />
+      </div>
+
+      <button class="btn btn-primary">Submit</button>
+    </form>
+  </div>
+</div>
